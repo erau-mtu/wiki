@@ -2,7 +2,7 @@
 title: MeshCore loendus
 description: 
 published: true
-date: 2026-11-30T16:00:55.873Z
+date: 2026-11-30T18:13:54.010Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-30T12:50:23.809Z
@@ -18,7 +18,7 @@ Iganädalane MeshCore loendus toimub **esmaspäeviti** kell **19:00** kuni **19:
 
 ![](/meshcore/meshcore_advert_juhend.png =666x)
 
-Esimene loendus toimub **2026-11-30** tund enne [Eesti DMR NET](https://www.dmr.ee/dmr-net/) [100. ringi](https://www.dmr.ee/eesti-dmr-net-laheneb-100-juubeliringile/) 🎉
+Esimene loendus toimus **2026-11-30** tund enne [Eesti DMR NET](https://www.dmr.ee/dmr-net/) [100. ringi](https://www.dmr.ee/eesti-dmr-net-laheneb-100-juubeliringile/) 🎉
 
 Loenduse ajal jagatakse MeshCore uudiseid ja tähelepanekuid `#estonia` kanalil (kui on mida jagada).
 
