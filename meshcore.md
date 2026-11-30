@@ -2,13 +2,13 @@
 title: MeshCore
 description: 
 published: true
-date: 2026-11-27T13:13:23.480Z
+date: 2026-11-30T12:50:54.514Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-09T08:48:13.457Z
 ---
 
-Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid)
+Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Loendus](/et/meshcore/loendus)
 
 [MeshCore](https://meshcore.io) on [LoRa](https://et.wikipedia.org/wiki/LoRa) tehnoloogiale ehitatud litsentsivaba raadiovõrk, mis võimaldab Internetist sõltumatut sõnumisidet. Võrk toetub vabatahtlike paigaldatud autonoomsetele repiiteritele, mis töötavad ka elektri ja internetiühendus puudumisel. MeshCore kasutamiseks on vajalik raadioseade *aka **companion***, mis liidestub nutitelefoniga üle sinihamba. Võrgu arendust ja haldust koordineerib [ERAÜ Raadiosidevõrkude toimkond](/et/erau/rsvt) koostöös [kriisiraadioside töörühmaga](https://www.erau.ee/et/kriisi-raadioside).
 
