@@ -2,7 +2,7 @@
 title: MeshCore loendus
 description: 
 published: true
-date: 2026-11-30T13:20:35.849Z
+date: 2026-11-30T13:29:14.756Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-30T12:50:23.809Z
@@ -15,6 +15,8 @@ Iganädalane MeshCore kasutajate loendus **esmaspäeviti** kell **19:00** kuni *
 * Osalemiseks saada *companion*ilt ***flood advert***.
 * Kirja lähevad kõik [Eesti *observer*iteni](https://litescope.kvlt.ee/observers) jõudnud *advert*id.
 * (Ede)tabelis arvestatakse üks *advert* seadme (võtme) kohta.
+
+![](/meshcore/meshcore_advert_juhend.png)
 
 Esimene loendus toimub **2026-11-30** tund enne [Eesti DMR NET](https://www.dmr.ee/dmr-net/) [100. ringi](https://www.dmr.ee/eesti-dmr-net-laheneb-100-juubeliringile/) 🎉
 
