@@ -2,13 +2,13 @@
 title: MeshCore repiiterid
 description: 
 published: true
-date: 2026-11-18T11:59:58.593Z
+date: 2026-11-30T12:52:10.934Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-11T09:38:46.676Z
 ---
 
-Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid)
+Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Loendus](/et/meshcore/loendus)
 
 MeshCore võrk toetub vabatahtlike paigaldatud autonoomsetele repiiteritele. Oluline märksõna on **autonoomsus**, sest ilma selleta ei ole *mesh*-tüüpi võrku üldse mõtet ehitada. Repiiteri asukoha valikul ja paigaldamisel tuleb silmas pidada paljusid nüansse, kuid kõige olulisemad on kõrgus ja korrektne antenni paigutus. Sellest ja teistest olulisematest detailidest repiiteri seadistamise, paigaldamise, ehitamise ja hooldamise ümber käesolevas tükis.
 
