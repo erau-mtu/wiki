@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-02T13:24:19.918Z
+date: 2026-12-02T13:30:47.726Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -95,32 +95,32 @@ TODO
 
 Järgnevad antennid on VNAga kontrollitud ja kvalifitseeruvad headeks:
 
-* [Hexaspot Whip SMA/RP-SMA](https://hexaspot.com/products/flexible-lora-antenna-868mhz)
-* [Hexaspot Tactical SMA](https://hexaspot.com/products/hexaspot-tactical-gooseneck-antenna-868mhz)
-* [Alfa 868 5 dBi N-tüüp](https://www.getic.ee/product/alfa-lora-halow-antenna-868mhz-5-dbi)
-* [Teadmata päritoluga pooleteisemeetrine N-tüüpi jalutuskepp mis kindlasti ei ole 12 dBi](https://www.photopoint.ee/vorguseadmed/2570888-lora-antenna-868mhz-12dbi-150cm) (tuntud kasutaja: ES5TV-R1)
+* hexaspot.com: [Whip SMA/RP-SMA](https://hexaspot.com/products/flexible-lora-antenna-868mhz)
+* hexaspot.com: [Tactical SMA](https://hexaspot.com/products/hexaspot-tactical-gooseneck-antenna-868mhz)
+* getic.ee: [Alfa 868 5 dBi N-tüüp](https://www.getic.ee/product/alfa-lora-halow-antenna-868mhz-5-dbi)
+* photopoint.ee: [Teadmata päritoluga pooleteisemeetrine N-tüüpi jalutuskepp mis kindlasti ei ole 12 dBi](https://www.photopoint.ee/vorguseadmed/2570888-lora-antenna-868mhz-12dbi-150cm) (tuntud kasutaja: ES5TV-R1)
 
 # Kaablid ja ühendused
 
-Lühemaid, kuni kahemeetriseid, sabasid sobib teha järgnevast materjalist:
+Eritellimusel erineva pikkuse ja pistikutega kaableid valmistavad:
+* [TehnoTurg-T](https://www.tehnoturg.ee) Tallinnas
+* [WiMo](https://www.wimo.com/en/cable-configurator) Saksamaal
+
+Lühemaid, kuni kahemeetriseid, sabasid sobib teha järgnevast [TehnoTurg-T](https://www.tehnoturg.ee) pakutavast materjalist:
 * [RG58 C/U MIL koaksiaalkaabel](https://www.tehnoturg.ee/et/rg58-c-u-mil-coaxial-cable-50ohm-o5mm-black)
 *  [RP-SMA isane nurgaga pistik](https://www.tehnoturg.ee/et/catalog/product/view/id/9887/)
 *  [SMA isane pistik](https://www.tehnoturg.ee/et/sma-male-connector-plug-crimp-solder-for-rg58-rf195)
 *  [N emane pistik](https://www.tehnoturg.ee/et/n-female-jack-crimp-solder-rg58)
 
-Eritellimusel erineva pikkuse ja pistikutega kaableid valmistavad:
-* [TehnoTurg-T](https://www.tehnoturg.ee/) Tallinnas
-* [WiMo](https://www.wimo.com/en/cable-configurator) Saksamaal
-
 # Filtrid
 
-* [sysmocom 863-870 MHz cavity filter](https://shop.sysmocom.de/868-863..870-MHz-cavity-filter-ISM-LoRa-SigFox-Helium/cf866.5-kt30)
+* sysmocom.de: [863-870 MHz cavity filter](https://shop.sysmocom.de/868-863..870-MHz-cavity-filter-ISM-LoRa-SigFox-Helium/cf866.5-kt30)
 
 # Akud
 
-* [Li-ion Samsung 18650 3,6V 3,5Ah](https://www.oomipood.ee/product/liion_aku_18650_36v_3500mah_8a_samsung_sdi)
-* [Li-ion  Xtar 18650 3,6V 3,5Ah](https://akuladu.ee/toode/li-ion-xtar18650-36v-35ah-panasonic/)
+* oomipood.ee: [Li-ion Samsung 18650 3,6V 3,5Ah](https://www.oomipood.ee/product/liion_aku_18650_36v_3500mah_8a_samsung_sdi)
+* akuladu.ee: [Li-ion  Xtar 18650 3,6V 3,5Ah](https://akuladu.ee/toode/li-ion-xtar18650-36v-35ah-panasonic/)
 
 # Päikesepaneelid
 
-* [Offgridtec 10W 12V monokristallpaneel](https://www.offgridtec.com/en/offgridtecr-10w-mono-12v-solar-panel.html)
+* offgridtec.com: [10W 12V monokristallpaneel](https://www.offgridtec.com/en/offgridtecr-10w-mono-12v-solar-panel.html)
