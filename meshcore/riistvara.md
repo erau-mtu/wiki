@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-02T13:08:48.666Z
+date: 2026-12-02T13:18:18.719Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -108,7 +108,7 @@ Lühemaid, kuni kahemeetriseid, sabasid sobib teha järgnevast materjalist:
 *  [SMA isane pistik](https://www.tehnoturg.ee/et/sma-male-connector-plug-crimp-solder-for-rg58-rf195)
 *  [N emane pistik](https://www.tehnoturg.ee/et/n-female-jack-crimp-solder-rg58)
 
-Eritellimusel erineva pikkuse ja pistikutega kaableid valmistab:
+Eritellimusel erineva pikkuse ja pistikutega kaableid valmistavad:
 * [TehnoTurg-T](https://www.tehnoturg.ee/) Tallinnas
 * [WiMo](https://www.wimo.com/en/cable-configurator) Saksamaal
 
