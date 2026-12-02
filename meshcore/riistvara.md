@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-02T13:18:18.719Z
+date: 2026-12-02T13:24:19.918Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -118,8 +118,9 @@ Eritellimusel erineva pikkuse ja pistikutega kaableid valmistavad:
 
 # Akud
 
-TODO
+* [Li-ion Samsung 18650 3,6V 3,5Ah](https://www.oomipood.ee/product/liion_aku_18650_36v_3500mah_8a_samsung_sdi)
+* [Li-ion  Xtar 18650 3,6V 3,5Ah](https://akuladu.ee/toode/li-ion-xtar18650-36v-35ah-panasonic/)
 
 # Päikesepaneelid
 
-TODO
+* [Offgridtec 10W 12V monokristallpaneel](https://www.offgridtec.com/en/offgridtecr-10w-mono-12v-solar-panel.html)
