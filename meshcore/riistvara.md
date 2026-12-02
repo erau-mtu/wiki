@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-11-30T12:51:56.299Z
+date: 2026-12-02T12:58:25.292Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -10,7 +10,7 @@ dateCreated: 2026-10-26T11:12:53.025Z
 
 Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Loendus](/et/meshcore/loendus)
 
-Kõik MeshCore seadmed koosnevad suuresti samadest komponentitest, sõltumata rollist. Samad kiibid leiab nii lõppkasutajale suunatud raadioseadme *aka **companion***i kui ka [repiiteri](/et/meshcore/repiiterid) seest. Seadme roll defineeritakse kasutaja poolt paigaldatava [tarkvara](/et/meshcore/tarkvara) abil. Natukene suunab valiku suunas ka tootja visioon. Kui teoorias saab *companion*ina kasutada kohmakat päikesepaneeliga karpi, siis praktikas pole see mobiilseks kasutamiseks kõige mugavam lahendus.
+Kõik MeshCore seadmed koosnevad suuresti samadest komponentitest, sõltumata rollist. Samad kiibid leiab nii lõppkasutajale suunatud raadioseadme *aka **companion***i kui ka [repiiteri](/et/meshcore/repiiterid) seest. Seadme roll defineeritakse [tarkvara](/et/meshcore/tarkvara) abil. Natukene suunab valiku suunas ka tootja visioon. Kui teoorias saab *companion*ina kasutada kohmakat päikesepaneeliga karpi, siis praktikas pole see mobiilseks kasutamiseks kõige mugavam lahendus.
 
 Tuntumad nimed on [Elecrow](https://www.elecrow.com), [Heltec](http://heltec.org), [LilyGo](https://lilygo.cc), [RAK](https://store.rakwireless.com) ja [Seeed Studio](https://seeedstudio.com). Valikut tegema asudes märkad ruttu kordumakippuvaid täheühendeid ja koode:
 * nRF ja ESP on protsessorid. Nende versioone on mitmeid, aga peamine erinevus on energiatarbes. Esimene on viimasest kuni viis korda säästlikum. Kuid viimasega saab ka WiFi, mis võimaldab *companioni*t või repiiterit üle IP-võrgu näppida.
