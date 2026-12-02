@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-02T12:58:25.292Z
+date: 2026-12-02T13:08:04.909Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -102,8 +102,15 @@ Järgnevad antennid on VNAga kontrollitud ja kvalifitseeruvad headeks:
 
 # Kaablid ja ühendused
 
-* [tehnoturg-t](https://www.tehnoturg.ee/) valmistab Tallinnas eritellimusel erineva pikkuse ja pistikutega kaableid
-* [WiMo](https://www.wimo.com/en/cable-configurator) Saksamaal teeb ka
+Lühemaid, kuni kahemeetriseid, sabasid sobib teha näiteks järgnevast materjalist:
+* [RG58 C/U MIL koaksiaalkaabel](https://www.tehnoturg.ee/et/rg58-c-u-mil-coaxial-cable-50ohm-o5mm-black)
+*  [RP-SMA isane nurgaga pistik](https://www.tehnoturg.ee/et/catalog/product/view/id/9887/)
+*  [SMA isane pistik](https://www.tehnoturg.ee/et/sma-male-connector-plug-crimp-solder-for-rg58-rf195)
+*  [N emane pistik](https://www.tehnoturg.ee/et/n-female-jack-crimp-solder-rg58)
+
+Eritellimusel erineva pikkuse ja pistikutega kaableid valmistab:
+* [TehnoTurg-T](https://www.tehnoturg.ee/) Tallinnas
+* [WiMo](https://www.wimo.com/en/cable-configurator) Saksamaal
 
 # Filtrid
 
