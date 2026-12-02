@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-02T13:30:47.726Z
+date: 2026-12-02T13:37:12.153Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -111,6 +111,11 @@ Lühemaid, kuni kahemeetriseid, sabasid sobib teha järgnevast [TehnoTurg-T](htt
 *  [RP-SMA isane nurgaga pistik](https://www.tehnoturg.ee/et/catalog/product/view/id/9887/)
 *  [SMA isane pistik](https://www.tehnoturg.ee/et/sma-male-connector-plug-crimp-solder-for-rg58-rf195)
 *  [N emane pistik](https://www.tehnoturg.ee/et/n-female-jack-crimp-solder-rg58)
+
+Vajalikud tööriistad:
+* [Kaabli puhastaja](https://www.tehnoturg.ee/et/lisavarustus/workshop-tools/312s-3-blade-stripper-for-coaxial-cables-rg213-214-rf400)
+* [Lõiketangid](https://www.tehnoturg.ee/et/lisavarustus/workshop-tools/pg-tr25-side-cutter-128mm)
+* [Pistiku tangid](https://www.tehnoturg.ee/et/ht-336f2-crimp-pliers-rg58-174-316)
 
 # Filtrid
 
