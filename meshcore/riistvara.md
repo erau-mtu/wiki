@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-02T13:08:04.909Z
+date: 2026-12-02T13:08:48.666Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -102,7 +102,7 @@ Järgnevad antennid on VNAga kontrollitud ja kvalifitseeruvad headeks:
 
 # Kaablid ja ühendused
 
-Lühemaid, kuni kahemeetriseid, sabasid sobib teha näiteks järgnevast materjalist:
+Lühemaid, kuni kahemeetriseid, sabasid sobib teha järgnevast materjalist:
 * [RG58 C/U MIL koaksiaalkaabel](https://www.tehnoturg.ee/et/rg58-c-u-mil-coaxial-cable-50ohm-o5mm-black)
 *  [RP-SMA isane nurgaga pistik](https://www.tehnoturg.ee/et/catalog/product/view/id/9887/)
 *  [SMA isane pistik](https://www.tehnoturg.ee/et/sma-male-connector-plug-crimp-solder-for-rg58-rf195)
