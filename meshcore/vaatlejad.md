@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-03T11:11:47.396Z
+date: 2026-12-03T11:13:24.731Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -15,6 +15,6 @@ Vaatleja ehk ***observer*** on MeshCore raadioseade, rakendus telefonis või arv
 Eesti MQTT vahendaja on majutatud ERAÜ andmekeskuses. Lugemine on kõikidele avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool. Ligipääse haldab ES5KVLT (*es5kvlt ät erau punkt ee* või saada priva *Discord*is).
 
 Vaatlejaks saab olla:
-* [ESP protsessoritega](/et/meshcore/riistvara) [repiiter](/et/meshcore/repiiterid) (seinatoitest, sest WiFi vajab rohkelt voolu)
+* [ESP protsessoritega](/et/meshcore/riistvara) [repiiter](/et/meshcore/repiiterid) [sobiva tarkvaraga](https://observer.gessaman.com) (seinatoitest, sest WiFi vajab rohkelt voolu)
 * [Home Assistant](https://www.home-assistant.io) [integratsioon](https://github.com/meshcore-dev/meshcore-ha)
 * [KiekR](https://kiekr.app) moblaäpp (üle sinihamba *companion*i küljes)
