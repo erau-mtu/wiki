@@ -2,7 +2,7 @@
 title: MeshCore loendus
 description: 
 published: true
-date: 2026-12-03T11:03:57.561Z
+date: 2026-12-03T11:50:35.822Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-30T12:50:23.809Z
@@ -13,7 +13,7 @@ Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tar
 Iganädalane MeshCore loendus toimub **esmaspäeviti** kell **19:00** kuni **19:59** (kaasa arvatud) Eesti aja järgi.
 
 * Osalemiseks saada *companion*ilt ***flood advert***.
-* Kirja lähevad kõik [Eesti *observer*iteni](https://litescope.kvlt.ee/observers) jõudnud *advert*id.
+* Kirja lähevad kõik [Eesti vaatlejateni](/et/meshcore/vaatlejad) jõudnud *advert*id.
 * (Ede)tabelis arvestatakse üks *advert* *companion*i (võtme) kohta.
 
 ![](/meshcore/meshcore_advert_juhend.png =666x)
