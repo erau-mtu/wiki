@@ -2,13 +2,13 @@
 title: MeshCore loendus
 description: 
 published: true
-date: 2026-11-30T18:13:54.010Z
+date: 2026-12-03T11:03:57.561Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-30T12:50:23.809Z
 ---
 
-Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Loendus](/et/meshcore/loendus)
+Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Vaatlejad](/et/meshcore/vaatlejad) | [Loendus](/et/meshcore/loendus)
 
 Iganädalane MeshCore loendus toimub **esmaspäeviti** kell **19:00** kuni **19:59** (kaasa arvatud) Eesti aja järgi.
 
