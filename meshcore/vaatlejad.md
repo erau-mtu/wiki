@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-03T11:19:12.904Z
+date: 2026-12-03T11:19:57.154Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -19,7 +19,7 @@ Vaatlejaks saab olla:
 
 # Seadistamine
 
-Eesti MQTT vahendaja on majutatud ERAÜ andmekeskuses. Lugemine on kõigile avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool. Ligipääse haldab ES5KVLT (*es5kvlt ät erau punkt ee* või saada priva *Discord*is).
+Eesti MQTT vahendaja on majutatud ERAÜ andmekeskuses. Lugemine on kõigile avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool. Ligipääse haldab ES5KVLT (*es5kvlt ät erau punkt ee* või priva *Discord*is).
 
 ## Repiiter
 
