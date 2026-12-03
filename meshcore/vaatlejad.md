@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-03T11:03:30.771Z
+date: 2026-12-03T11:07:53.066Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -10,9 +10,9 @@ dateCreated: 2026-12-03T10:09:00.629Z
 
 Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Vaatlejad](/et/meshcore/vaatlejad) | [Loendus](/et/meshcore/loendus)
 
-Vaatleja ehk ***observer*** on MeshCore raadioseade, rakendus telefonis või arvutis, mis saadab kuuldud paketid edasi [MQTT](https://en.wikipedia.org/wiki/MQTT) vahendajale Internetis. Vahendaja külge ühenduvad võrguanalüsaatorid (viited leiad [MeshCore esilehelt](/et/meshcore)) ja joonistavad vaatlejate poolt keskele kokku saadetud andmete pealt ilusaid pilte ja tabeleid.
+Vaatleja ehk ***observer*** on MeshCore raadioseade, rakendus telefonis või arvutis, mis saadab kuuldud paketid edasi [MQTT](https://en.wikipedia.org/wiki/MQTT) vahendajale Internetis. Vahendaja külge ühenduvad võrguanalüsaatorid (viited leiad [MeshCore esilehelt](/et/meshcore)) ning joonistavad vaatlejate saadetud andmete pealt ilusaid pilte ja tabeleid.
 
-Eestis on kasutusel üks keskne MQTT server mis on majutatud ERAÜ andmekeskuses. Lugemine on kõikidele piiranguteta avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool.
+Eesti MQTT vahendaja on majutatud ERAÜ andmekeskuses. Lugemine on kõikidele piiranguteta avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool.
 
 Vaatlejaks saab olla:
 * [ESP protsessoritega](/et/meshcore/riistvara) [repiiterid](/et/meshcore/repiiterid) (seinatoitest, sest WiFi vajab rohkelt voolu)
