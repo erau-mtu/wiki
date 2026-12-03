@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-03T11:13:24.731Z
+date: 2026-12-03T11:14:46.471Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -18,3 +18,17 @@ Vaatlejaks saab olla:
 * [ESP protsessoritega](/et/meshcore/riistvara) [repiiter](/et/meshcore/repiiterid) [sobiva tarkvaraga](https://observer.gessaman.com) (seinatoitest, sest WiFi vajab rohkelt voolu)
 * [Home Assistant](https://www.home-assistant.io) [integratsioon](https://github.com/meshcore-dev/meshcore-ha)
 * [KiekR](https://kiekr.app) moblaäpp (üle sinihamba *companion*i küljes)
+
+# Seadistamine
+
+## Repiiter
+
+TODO
+
+## Home Assistant
+
+TODO
+
+## KiekR
+
+TODO
