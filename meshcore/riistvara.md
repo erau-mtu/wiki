@@ -2,13 +2,13 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-02T13:37:12.153Z
+date: 2026-12-03T11:03:37.473Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
 ---
 
-Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Loendus](/et/meshcore/loendus)
+Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Vaatlejad](/et/meshcore/vaatlejad) | [Loendus](/et/meshcore/loendus)
 
 Kõik MeshCore seadmed koosnevad suuresti samadest komponentitest, sõltumata rollist. Samad kiibid leiab nii lõppkasutajale suunatud raadioseadme *aka **companion***i kui ka [repiiteri](/et/meshcore/repiiterid) seest. Seadme roll defineeritakse [tarkvara](/et/meshcore/tarkvara) abil. Natukene suunab valiku suunas ka tootja visioon. Kui teoorias saab *companion*ina kasutada kohmakat päikesepaneeliga karpi, siis praktikas pole see mobiilseks kasutamiseks kõige mugavam lahendus.
 
