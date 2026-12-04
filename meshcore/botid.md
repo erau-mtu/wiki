@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-04T15:21:24.088Z
+date: 2026-12-04T15:29:20.759Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-04T13:22:20.285Z
 
 Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Vaatlejad](/et/meshcore/vaatlejad) | [Botid](/et/meshcore/botid) | [Loendus](/et/meshcore/loendus)
 
-TODO
+*Bot*id ehk robotid on automaatvastajad mis reageerivad kasutajate saadetud sõnumite peale. Enamasti jälgitakse `#bot` kanalit, kuid osad passivad ka `#test` kanalis.
 
 # Kriisibot
 
