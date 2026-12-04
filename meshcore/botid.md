@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-04T14:34:11.353Z
+date: 2026-12-04T14:34:27.182Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -40,5 +40,5 @@ Asub Tartus.
 
 Omanik ES5KVLT. Asuvad Tartus samanimeliste repiiterite juures.
 Vastavad `ping` sõnumitele `pong`iga peale kättesaamiskinnitus(t)e saatmist.
-Ei jälgi ühtegi kanalit.
 Vastamiseks peavad teadma sinu võtit, seega eelnev *advert* vajalik.
+Ei jälgi ühtegi kanalit.
