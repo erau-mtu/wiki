@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-04T15:29:20.759Z
+date: 2026-12-04T15:30:15.507Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -41,7 +41,4 @@ Asub Tartus.
 > `2026-12-04` Iuridicum 🤖 on Malmi repiiteri juures remondis :)
 {.is-warning}
 
-Omanik ES5KVLT. Asuvad Tartus samanimeliste repiiterite juures, vaikeskoop on `tartu`.
-Vastavad `ping` sõnumitele `pong`iga peale kättesaamiskinnitus(t)e saatmist.
-Vastamiseks peavad teadma sinu võtit, seega eelnev *advert* vajalik.
-Ei jälgi ühtegi kanalit.
+Omanik ES5KVLT. Asuvad Tartus samanimeliste repiiterite juures, vaikeskoop on `tartu`. Vastavad `ping` sõnumitele `pong`iga peale kättesaamiskinnitus(t)e saatmist. Vastamiseks peavad teadma sinu võtit, seega eelnev *advert* vajalik. Ei jälgi ühtegi kanalit.
