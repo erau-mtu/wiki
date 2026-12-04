@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-04T14:33:33.314Z
+date: 2026-12-04T14:33:43.228Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -14,11 +14,11 @@ TODO
 
 # Kriisibot
 
-TODO
+Asub Tallinnas.
 
 # 🤖 K-Space Bot
 
-TODO
+Asub Tallinnas.
 
 # 😸 CaTGC Bot
 
