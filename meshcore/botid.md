@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-04T15:08:40.319Z
+date: 2026-12-04T15:21:24.088Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -37,6 +37,9 @@ Omanik ES2ICE. Asub Kosel.
 Asub Tartus.
 
 # Malmi 🤖 & Iuridicum 🤖
+
+> `2026-12-04` Iuridicum 🤖 on Malmi repiiteri juures remondis :)
+{.is-warning}
 
 Omanik ES5KVLT. Asuvad Tartus samanimeliste repiiterite juures, vaikeskoop on `tartu`.
 Vastavad `ping` sõnumitele `pong`iga peale kättesaamiskinnitus(t)e saatmist.
