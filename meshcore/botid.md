@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-04T14:28:49.870Z
+date: 2026-12-04T14:33:18.369Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -26,11 +26,11 @@ TODO
 
 # LGJ
 
-TODO
+Omanik ES5NHC. Asub Lagujas.
 
 # Kose 👀
 
-TODO
+Omanik ES2ICE. Asub Kosel.
 
 # Mureli Ai
 
