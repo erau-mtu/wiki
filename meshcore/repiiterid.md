@@ -2,7 +2,7 @@
 title: MeshCore repiiterid
 description: 
 published: true
-date: 2026-12-03T11:03:49.078Z
+date: 2026-12-04T12:45:13.522Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-11T09:38:46.676Z
@@ -48,6 +48,7 @@ region save
 
 clock sync
 powersaving on
+set repeat on
 ```
 
 ## Pane tähele
