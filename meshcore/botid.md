@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-05T13:08:18.854Z
+date: 2026-12-06T15:20:48.092Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -41,4 +41,11 @@ Asub Tartus.
 > `2026-12-04` Iuridicum 🤖 on Malmi repiiteri juures remondis :)
 {.is-warning}
 
-Omanik ES5KVLT. Asuvad Tartus samanimeliste repiiterite juures. Vaikeskoop on `tartu` ja seetõttu *flood* vastused kaugele ei jõua. Vastavad `ping` sõnumile `pong`iga peale kättesaamiskinnitus(t)e saatmist, kuid mitte rohkem kui üks kord minutis. Vastamiseks peavad teadma sinu võtit, seega eelnev *advert* vajalik. Ei jälgi ühtegi kanalit. 
+* Omanik ES5KVLT.
+* Asub Tartus samanimelise repiiteri juures.
+* Vastab `ping` sõnumile `pong`iga peale kättesaamiskinnitus(t)e saatmist, kuid mitte rohkem kui üks kord minutis.
+* Kättesaamiskinnitus(ed) ehk `ACK` pakett saadetakse alati - 2 paketti *direct* sõnumi puhul ja 1 *flood*iga saabunud sõnumile.
+* Kui *direct* sõnumiga saadetud `pong` ei saa mõistliku ajaga kättesaamiskinnitust, siis kordab saatmist *flood*iga.
+* Vaikeskoobiks on `tartu` ja seetõttu *flood* vastused kaugele ei jõua.
+* Vastamiseks peab teadma sinu võtit, seega eelnev *advert* vajalik.
+* Ei jälgi ühtegi kanalit.
