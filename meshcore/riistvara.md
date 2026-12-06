@@ -2,7 +2,7 @@
 title: MeshCore riistvara
 description: 
 published: true
-date: 2026-12-04T13:22:56.936Z
+date: 2026-12-06T20:23:39.088Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-26T11:12:53.025Z
@@ -43,7 +43,7 @@ Tugeva korpusega (aga mitte veekindel) nRF *companion* sinihambaga kasutamiseks.
 
 ### Heltec Mesh Node T1
 
-Väike ja tubli ning tolmu- ja niiskuskindel (IP65) nRF *companion* sinihambaga kasutamiseks. Nupud on raskesti vajutatavad, kuid pika peale lähevad veidi pehmemaks. Antenn on nõrk, seega sobib kasutamiseks piirkonnas kus repiiterid ei asu kaugel. Aku kestus kuni nädal. Hea seade testimaks reaalseid leviolusid, sest tegemist on just sellise formaadiga mida tavainimene või laps koolikotis kaasas kannaks.
+Väike ja tubli ning tolmu- ja niiskuskindel (IP65) nRF *companion* sinihambaga kasutamiseks. Nupud on raskesti vajutatavad, kuid pika peale lähevad veidi pehmemaks. Antenn on nõrk, seega sobib kasutamiseks piirkonnas kus repiiterid ei asu kaugel. Aku kestus nädala kandis, vahel veidi rohkemgi. Hea seade testimaks reaalseid leviolusid, sest tegemist on just sellise formaadiga mida tavainimene või laps koolikotis kaasas kannaks.
 
 * [Tootja koduleht](https://heltec.org/project/mesh-node-t1/)
 
