@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-06T15:20:48.092Z
+date: 2026-12-06T15:23:05.390Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -38,7 +38,7 @@ Asub Tartus.
 
 # Malmi 🤖 & Iuridicum 🤖
 
-> `2026-12-04` Iuridicum 🤖 on Malmi repiiteri juures remondis :)
+> `2026-12-06` Iuridicum 🤖 on Malmi repiiteri juures kohendamisel ja seetõttu tulevad vastused samast kohast.
 {.is-warning}
 
 * Omanik ES5KVLT.
