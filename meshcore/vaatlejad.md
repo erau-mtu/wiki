@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-09T07:23:42.635Z
+date: 2026-12-09T07:24:54.891Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -34,7 +34,7 @@ set mqtt1.password parool
 reboot
 ```
 
-[MeshMapper](https://wiki.meshmapper.net/mqtt-main/) vahendajaga ühenduse lisamine pole vajalik, sest Eesti vahendaja edastab kõik paketid ka neile.
+[MeshMapper](https://tll.meshmapper.net) vahendajaga ühenduse lisamine pole vajalik, sest Eesti vahendaja edastab kõik paketid ka neile.
 
 Vaata ka [vaatleja tarkvara juhendit](https://observer.gessaman.com/docs).
 
