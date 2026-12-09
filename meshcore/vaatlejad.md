@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-04T13:23:18.930Z
+date: 2026-12-09T07:23:42.635Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -10,7 +10,7 @@ dateCreated: 2026-12-03T10:09:00.629Z
 
 Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tarkvara](/et/meshcore/tarkvara) | [Repiiterid](/et/meshcore/repiiterid) | [Vaatlejad](/et/meshcore/vaatlejad) | [Botid](/et/meshcore/botid) | [Loendus](/et/meshcore/loendus)
 
-Vaatleja ehk ***observer*** on MeshCore raadioseade, rakendus telefonis või arvutis, mis saadab kuuldud paketid edasi [MQTT](https://en.wikipedia.org/wiki/MQTT) vahendajale Internetis. Vahendaja külge ühenduvad võrguanalüsaatorid (viited leiad [MeshCore esilehelt](/et/meshcore)) ning joonistavad vaatlejate saadetud andmete pealt ilusaid pilte ja tabeleid.
+Vaatleja ehk ***observer*** on MeshCore raadioseade, rakendus telefonis või arvutis, mis saadab kuuldud paketid edasi [MQTT](https://en.wikipedia.org/wiki/MQTT) **vahendaja**le Internetis. Vahendaja külge ühenduvad võrguanalüsaatorid (viited leiad [MeshCore esilehelt](/et/meshcore)) ning joonistavad vaatlejate saadetud andmete pealt ilusaid pilte ja tabeleid.
 
 Vaatlejaks saab olla:
 * [ESP protsessoriga](/et/meshcore/riistvara) [repiiter](/et/meshcore/repiiterid) millele on paigaldatud [õige tarkvara](https://observer.gessaman.com) ja evib internetiühendust
@@ -19,11 +19,24 @@ Vaatlejaks saab olla:
 
 # Seadistamine
 
-Eesti MQTT vahendaja on majutatud ERAÜ andmekeskuses. Lugemine on kõigile avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool. Ligipääse haldab ES5KVLT (*es5kvlt ät erau punkt ee* või priva *Discord*is).
+Eesti vahendaja `mqtt.meshcore.ee` on majutatud ERAÜ andmekeskuses. Lugemine on kõigile avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool. Ligipääse haldab ES5KVLT (*es5kvlt ät erau punkt ee* või priva *Discord*is).
 
 ## Repiiter
 
-TODO
+```
+set mqtt.iata TLL
+set mqtt.neighbors on
+set mqtt1.preset custom
+set mqtt1.server mqtt.meshcore.ee
+set mqtt1.port 1883
+set mqtt1.username kasutaja
+set mqtt1.password parool
+reboot
+```
+
+[MeshMapper](https://wiki.meshmapper.net/mqtt-main/) vahendajaga ühenduse lisamine pole vajalik, sest Eesti vahendaja edastab kõik paketid ka neile.
+
+Vaata ka [vaatleja tarkvara juhendit](https://observer.gessaman.com/docs).
 
 ## Home Assistant
 
