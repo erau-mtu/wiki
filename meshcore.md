@@ -2,7 +2,7 @@
 title: MeshCore
 description: 
 published: true
-date: 2026-12-04T13:22:50.706Z
+date: 2026-12-09T07:27:11.372Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-09T08:48:13.457Z
@@ -14,7 +14,7 @@ Navigeeri: [MeshCore](/et/meshcore) | [Riistvara](/et/meshcore/riistvara) | [Tar
 
 # Kohalik vaade
 
-- [MeshMapper levikaart](https://baltic.meshmapper.net/?lat=58.61173&lon=25.70129&zoom=8.00)
+- [MeshMapper levikaart](https://tll.meshmapper.net/?lat=58.61173&lon=25.70129&zoom=8.00)
 - [ES5NHC võrguanalüsaator](https://corescope.es5nhc.ee)
 - [ES5KVLT võrguanalüsaator](https://litescope.kvlt.ee) ja [*Tropoparty* agregaator](https://tropoparty.kvlt.ee)
 
