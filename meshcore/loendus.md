@@ -2,7 +2,7 @@
 title: MeshCore loendus
 description: 
 published: true
-date: 2026-12-04T13:23:36.190Z
+date: 2026-12-09T15:08:20.420Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-30T12:50:23.809Z
@@ -22,4 +22,4 @@ Esimene loendus toimus **2026-11-30** tund enne [Eesti DMR NET](https://www.dmr.
 
 Loenduse ajal jagatakse MeshCore uudiseid ja tähelepanekuid `#estonia` kanalil (kui on mida jagada).
 
-Loendust viib läbi **ES5KVLT** ja tulemused avaldatakse (esialgu käsitsi) [meshcore.kvlt.ee](https://meshcore.kvlt.ee) saidil.
+Loendust viib läbi **ES5KVLT** ja tulemused avaldatakse [siin](/et/meshcore/loendus/2026).
