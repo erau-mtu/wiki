@@ -2,7 +2,7 @@
 title: MeshCore repiiterid
 description: 
 published: true
-date: 2026-12-04T13:23:11.362Z
+date: 2026-12-09T07:32:00.820Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-11T09:38:46.676Z
@@ -19,6 +19,7 @@ Alustame seadistamisest, sest eeldame, et oled kiiruga juba midagi [kokku ladunu
 Esmane repiiteri seadistus tuleb teha üle USB kasutades ühte järgnevast:
 * [config.meshcore.io](https://config.meshcore.io) (vali *Console*)
 * [meshcore-cli](https://github.com/meshcore-dev/meshcore-cli)
+* `minicom`, `screen`, `tio` või mistahes muu *serial* liidese utikas
 
 Repiiterit saab seadistada ka *companion*i kaudu (MeshCore rakenduses *Log In*). Selleks tuleb repiiteris seadistada administraatori parool või lisada oma *companion*i avalik võti (*Public Key*) pääsunimekirja (*Access Control*).
 
