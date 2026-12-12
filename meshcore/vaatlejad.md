@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-12T14:02:58.871Z
+date: 2026-12-12T14:05:04.064Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -26,13 +26,19 @@ Eesti vahendaja `mqtt.meshcore.ee` on majutatud ERAÜ andmekeskuses. Lugemine on
 ## Repiiter
 
 ```
+set wifi.ssid SinuWifiNimi
+set wifi.pwd SinuWifiParool
+set wifi.powersave none
+
 set mqtt.iata TLL
 set mqtt.neighbors on
+
 set mqtt1.preset custom
 set mqtt1.server mqtt.meshcore.ee
 set mqtt1.port 1883
 set mqtt1.username kasutaja
 set mqtt1.password parool
+
 reboot
 ```
 
