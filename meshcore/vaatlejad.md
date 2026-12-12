@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-09T07:24:54.891Z
+date: 2026-12-12T10:58:01.270Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -20,6 +20,8 @@ Vaatlejaks saab olla:
 # Seadistamine
 
 Eesti vahendaja `mqtt.meshcore.ee` on majutatud ERAÜ andmekeskuses. Lugemine on kõigile avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool. Ligipääse haldab ES5KVLT (*es5kvlt ät erau punkt ee* või priva *Discord*is).
+
+[Ajaloolistel põhjustel](https://wiki.meshmapper.net/onboarding/) lahterdatakse Eesti MeshCore liiklus Tallinna lennujaama koodi **TLL** alla.
 
 ## Repiiter
 
