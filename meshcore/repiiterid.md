@@ -2,7 +2,7 @@
 title: MeshCore repiiterid
 description: 
 published: true
-date: 2026-12-09T07:33:06.539Z
+date: 2026-12-15T10:09:22.456Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-11T09:38:46.676Z
@@ -26,6 +26,8 @@ Repiiterit saab seadistada ka *companion*i kaudu (MeshCore rakenduses *Log In*).
 Näituseks käsuread mille ükshaaval sisestamisel võiksid saada hästi käituva repiiteri:
 
 ```
+clock sync
+
 setperm S1NU4V4L1KV6TI 3
 set owner.info sina@example.com
 
@@ -47,7 +49,6 @@ region put harjumaa
 region put tallinn
 region save
 
-clock sync
 powersaving on
 set repeat on
 ```
