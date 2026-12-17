@@ -2,7 +2,7 @@
 title: MeshCore vaatlejad
 description: 
 published: true
-date: 2026-12-12T14:17:11.284Z
+date: 2026-12-17T12:56:16.838Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-03T10:09:00.629Z
@@ -20,6 +20,8 @@ Vaatlejaks saab olla:
 # Seadistamine
 
 Eesti vahendaja on majutatud ERAÜ andmekeskuses. Lugemine on kõigile avatud, kuid kirjutamiseks on vajalik kasutajanimi ja parool. Ligipääse haldab ES5KVLT (*es5kvlt ät erau punkt ee* või priva *Discord*is).
+
+Vahendaja kuulab TCP portidel `1883` (MQTT), `8883` (MQTT+TLS) ja `9001` (WebSockets+TLS). Kas kasutada TLSi või mitte on isiklik eelistus. Praktikas tähendab see suuremat mälukasutust niigi kitsastes oludes tegutsevale repiiterile. Raadioeeter on avalik ruum ja MeshCore krüpto toimib sellest sõltumatult. Kasuta TLSi kui sa ei usalda internetiühenduse pakkujat repiiteri küljes.
 
 [Ajaloolistel põhjustel](https://wiki.meshmapper.net/onboarding/) lahterdatakse Eesti MeshCore liiklus Tallinna lennujaama koodi **TLL** alla ja me ei saa seda muuta.
 
