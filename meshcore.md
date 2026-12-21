@@ -2,7 +2,7 @@
 title: MeshCore
 description: 
 published: true
-date: 2026-12-12T10:51:09.655Z
+date: 2026-12-21T10:18:23.684Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-09T08:48:13.457Z
@@ -45,9 +45,3 @@ Soovituslikud võrguparameetrid:
 | #kriis | ee | Kriisiboti teated |
 | #bot | ee | Erinevate bottide kräunutamine |
 | #test | ee | Levitestid jmt |
-
-# Vaata ka
-
-* [Raadiosidehuvilised Discordis](https://discord.gg/Z9u5QcDTfZ)
-* [MeshCore 2026 kokkuvõte](/et/meshcore/2026-kokkuvote)
-* [K-Space MeshCore jutud](https://wiki.k-space.ee/en/projects/radio/MeshCore)
