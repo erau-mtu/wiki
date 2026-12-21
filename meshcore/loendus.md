@@ -2,7 +2,7 @@
 title: MeshCore loendus
 description: 
 published: true
-date: 2026-12-21T11:29:25.577Z
+date: 2026-12-21T11:44:34.834Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-30T12:50:23.809Z
