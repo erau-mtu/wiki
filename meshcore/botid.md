@@ -2,7 +2,7 @@
 title: MeshCore botid
 description: 
 published: true
-date: 2026-12-26T13:39:20.278Z
+date: 2026-12-26T13:40:09.682Z
 tags: 
 editor: markdown
 dateCreated: 2026-12-04T13:22:20.285Z
@@ -41,7 +41,6 @@ Asub Tartus.
 * Omanik ES5KVLT.
 * Asuvad Tartus samanimeliste repiiterite juures.
 * Vastavad `ping` sõnumile `pong`iga peale kättesaamiskinnitus(t)e saatmist.
-* Kättesaamiskinnitus(ed) ehk `ACK` pakett saadetakse alati - 2 paketti *direct* sõnumi puhul ja 1 *flood*iga saabunud sõnumile.
 * Kui *direct* sõnumiga saadetud `pong` ei saa mõistliku ajaga kättesaamiskinnitust, siis kordab saatmist *flood*iga.
 * Vaikeskoobiks on `tartu` ja seetõttu *flood* vastused kaugele ei jõua.
 * Vastamiseks peavad teadma sinu võtit, seega eelnev *advert* vajalik.
