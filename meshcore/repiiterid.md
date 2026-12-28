@@ -2,7 +2,7 @@
 title: MeshCore repiiterid
 description: 
 published: true
-date: 2026-12-15T10:09:22.456Z
+date: 2026-12-28T12:38:11.519Z
 tags: 
 editor: markdown
 dateCreated: 2026-10-11T09:38:46.676Z
@@ -42,7 +42,7 @@ set dutycycle 10
 set path.hash.mode 1
 set advert.interval 0
 set flood.advert.interval 24
-set loop.detect moderate
+set loop.detect strict
 
 region default ee
 region put harjumaa
